@@ -1,0 +1,12 @@
+input ng-touched.ng-invalid,
+input ng-dirty.ng-invalid{
+    border: 2px sold red;;
+}
+
+input ng-touched.ng-valid,
+input ng-dirty.ng-valid{
+    border: 2px sold rgb(0, 153, 255);;
+}   
+.card {
+  box-shadow: 0 4px 15px rgba(95, 93, 95, 0.5);
+}
