@@ -13,6 +13,7 @@ export class AppComponent {
 
 
   onLogin(){
+    console.log(this.LoginForm)
       this.LoginForm.resetForm();
 
 

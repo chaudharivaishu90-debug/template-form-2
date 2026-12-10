@@ -44,6 +44,7 @@
               *ngIf="Select.touched && Select.hasError('required')">
                Please select your security question
 </strong>
+<br>
               <label for="Answer">Answer</label>
               <input type="text" name="Answer" id="Answer"  #Answer="ngModel" ngModel required Answer class="form-control">
               <strong class="text-danger" *ngIf="Answer.touched && Answer.hasError('required')" >Answer is required</strong>
