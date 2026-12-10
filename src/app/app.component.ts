@@ -7,9 +7,14 @@ import { NgForm } from '@angular/forms';
 })
 export class AppComponent {
   title = 'template-form-2';
-
 @ViewChild('LoginForm')LoginForm!:NgForm;
+
+
+
+
   onLogin(){
+      this.LoginForm.resetForm();
+
 
   }
 }

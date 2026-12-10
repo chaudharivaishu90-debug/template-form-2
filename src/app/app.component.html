@@ -32,7 +32,46 @@
             
 
             </div>
-            <button class="btn btn-block btn-dark" >Login</button>
+            <div class="form-group">
+              <label for="">Select Your Security question</label>
+
+              <select name="Select"  class="form-control" #Select="ngModel"  ngModel required Select>
+                <option value="">Select</option>
+              <option value="YourSchoolname">Your School name?</option>
+              <option value="YourFavoriteMovie">Your Favorite Movie</option>
+              </select>
+              <strong class="text-danger"
+              *ngIf="Select.touched && Select.hasError('required')">
+               Please select your security question
+</strong>
+              <label for="Answer">Answer</label>
+              <input type="text" name="Answer" id="Answer"  #Answer="ngModel" ngModel required Answer class="form-control">
+              <strong class="text-danger" *ngIf="Answer.touched && Answer.hasError('required')" >Answer is required</strong>
+            </div>
+            <div class="form-group">
+              <label for="isSubscribe">
+                <input type="checkbox" ngModel #isSubscribe="ngModel" name="isSubscribe"
+                id="isSubscribe"> Subscribe for daily updates.
+              </label>
+                          </div>
+                  <div class="form-group">
+              <label for="mocemail" class="mr-2">
+                <input  value="Email" type="radio" name="modeofcontact" ngModel>
+                Email
+              </label>
+
+              <label for="mocphone" class="mr-2">
+                <input  value="Phone" type="radio" name="modeofcontact" ngModel>
+                Phone
+              </label>
+
+              <label for="mocsms" class="mr-2">
+                <input type="radio"  value="SMS"   name="modeofcontact" ngModel>
+                SMS
+              </label>
+              </div>
+            <button class="btn btn-block btn-dark" 
+            [disabled]="LoginForm.invalid">Login</button>
           </form>
         </div>
       </div>
